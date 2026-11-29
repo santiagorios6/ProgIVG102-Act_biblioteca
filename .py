@@ -163,6 +163,13 @@ class Externo(Usuario):
     def multa_por_dia(self):
         return 1000
 
+class Investigador(Usuario):
+    def limite_prestamos(self):
+        return 10
+
+    def multa_por_dia(self):
+        return 0
+
 
 class Notificador(ABC):
    
